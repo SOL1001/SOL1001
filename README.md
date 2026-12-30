@@ -8,7 +8,7 @@
 🌍 Based in Addis Ababa, Ethiopia | 📧 solyitayew7@gmail.com | 🔗 [My Portfolio](https://solomon-portfolio-murex.vercel.app/)
 
 ## 🔥 Experience
-- 💼 **Full-Stack Developer** at *Eagle Lion System Technology* (Oct 2025 - Present) — Engineering microservices for CBE Super App and StarPay gateway.
+- 💼 **Full-Stack Developer** at *Eagle Lion System Technology* (Oct 2025 - Present) 
 - 💼 **Full-Stack Developer** at *Guba Technology* (Sep 2024 - Oct 2025) — Architected large-scale ERPs (Gift Real Estate, Defence Force).
 - 💼 **Full-Stack Developer** at *AddisPay* (Jun 2023 - Sep 2024) — Designed checkout services and multi-bank payment systems.
 
